@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Partner activation 14 ngày · hiện 1/14 ≈ 7% (5/14 ≈ 36% sau 60 ngày) · XÁM, vì ngưỡng TỰ ĐO chưa có mốc tới 24/01/2027.
+- Luật chạy đầu tiên: Luật 2, sớm nhất 11/01/2027 khi L2 có mốc và đỏ 2 tuần; hôm nay chưa luật nào vượt ngưỡng đã commit (O2 = 600đ đang Vàng), nhưng 31% cuộc gọi bị chuyển người đã báo trước.
+- Tôi sẽ KHÔNG: đổi sang mô hình ngôn ngữ hay giọng đọc đắt hơn để chữa tỷ lệ chốt vé, và không ký thêm nền tảng khi 9/14 nhà xe đã ký còn chưa chạy.
